@@ -15,10 +15,23 @@ agedir ships as a single statically-linked binary (no external `age` installatio
 
 ## Installation
 
-### Homebrew (macOS / Linux)
+### Homebrew
 
 ```sh
 brew install asmz/tap/agedir
+```
+
+### aqua
+
+```sh
+aqua g -i asmz/agedir
+aqua install
+```
+
+### mise
+
+```sh
+mise use -g aqua:asmz/agedir
 ```
 
 ### install.sh (Linux / macOS)
